@@ -1,0 +1,72 @@
+.hero {
+  background: #fce4ec url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&h=600&fit=crop') no-repeat center center;
+  background-size: cover;
+  height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.15);
+}
+
+/* Decorative hanging ribbons and foliage */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 120%;
+  height: 100%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at top, rgba(255, 230, 240, 0.65) 0%, transparent 60%),
+              linear-gradient(to bottom, rgba(255,255,255,0.5) 0%, transparent 50%),
+              linear-gradient(to bottom, rgba(255, 192, 203, 0.4) 0%, transparent 40%),
+              linear-gradient(to bottom, rgba(200, 240, 215, 0.3) 0%, transparent 35%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  padding: 2rem;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+.cta-button {
+  display: inline-block;
+  background: #ffb6c1;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+  background: #ffc0cb;
+}
